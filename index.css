@@ -1,0 +1,596 @@
+
+/* GLOBAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fffaf1;
+    color: #302015;
+}
+
+:root {
+    --saffron: #e87517;
+    --gold: #d9a441;
+    --dark: #26160d;
+    --cream: #fff5e5;
+}
+
+.section {
+    padding: 90px 8%;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* NAVBAR */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #26160d;
+}
+
+.navbar {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+}
+
+.logo {
+    color: #f5b942;
+    font-family: 'Cinzel', serif;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f5b942;
+}
+
+.menu-btn {
+    display: none;
+    color: white;
+    background: transparent;
+    border: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 620px;
+    background:
+        linear-gradient(
+            rgba(27, 15, 6, 0.72),
+            rgba(27, 15, 6, 0.72)
+        ),
+        url("images/temple.jpg");
+
+    background-position: center;
+    background-size: cover;
+
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 750px;
+    z-index: 2;
+    animation: fadeUp 1.2s ease;
+}
+
+.subtitle {
+    color: #f8c45a;
+    letter-spacing: 3px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(35px, 5vw, 60px);
+    line-height: 1.35;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #f5b942;
+}
+
+.hero-description {
+    max-width: 600px;
+    line-height: 1.9;
+    color: #eee0d0;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: var(--saffron);
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #c75a08;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    border-color: white;
+    color: white;
+}
+
+.secondary-btn:hover {
+    background: white;
+    color: var(--dark);
+}
+
+.om-symbol {
+    position: absolute;
+    right: 10%;
+    top: 25%;
+    font-size: clamp(150px, 25vw, 300px);
+    color: rgba(255, 255, 255, 0.09);
+    font-family: serif;
+}
+
+
+/* SECTION HEADING */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading > p {
+    color: var(--saffron);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(27px, 4vw, 38px);
+    margin: 12px 0;
+}
+
+.line {
+    height: 3px;
+    width: 65px;
+    background: var(--gold);
+    margin: auto;
+}
+
+
+/* ABOUT */
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-image img {
+    height: 390px;
+    border-radius: 8px;
+    box-shadow: 12px 12px 0 #f3d9ad;
+}
+
+.about-text h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #68594c;
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--saffron);
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+
+/* SCRIPTURES */
+
+.scriptures {
+    background: #fff1dc;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.info-card {
+    background: white;
+    border-radius: 9px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(50, 30, 10, 0.08);
+    transition: 0.35s;
+}
+
+.info-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(50, 30, 10, 0.15);
+}
+
+.info-card img {
+    height: 220px;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    font-size: 13px;
+    color: #746355;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.card-content a {
+    color: var(--saffron);
+    font-weight: 600;
+    font-size: 13px;
+}
+
+
+/* TEACHINGS */
+
+.teaching-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.teaching-box {
+    text-align: center;
+    padding: 35px 20px;
+    border: 1px solid #f0dfc5;
+    border-radius: 8px;
+    background: white;
+    transition: 0.3s;
+}
+
+.teaching-box:hover {
+    background: #fff0d7;
+    transform: translateY(-7px);
+}
+
+.teaching-box span {
+    font-size: 42px;
+}
+
+.teaching-box h3 {
+    font-family: 'Cinzel', serif;
+    margin: 15px 0;
+}
+
+.teaching-box p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #756657;
+}
+
+
+/* WISDOM */
+
+.wisdom {
+    text-align: center;
+    background:
+        linear-gradient(rgba(36, 19, 7, .85), rgba(36, 19, 7, .85)),
+        url("images/gita.jpg") center/cover;
+
+    color: white;
+}
+
+.wisdom-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.wisdom h2 {
+    font-family: 'Cinzel', serif;
+    color: #f5b942;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.wisdom h3 {
+    font-size: 22px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.wisdom-content > p:not(.subtitle) {
+    color: #eee0d0;
+    line-height: 1.8;
+}
+
+.wisdom span {
+    display: block;
+    color: #f5b942;
+    margin-top: 20px;
+}
+
+
+/* FESTIVALS */
+
+.festivals {
+    background: #fff1dc;
+}
+
+.festival-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.festival-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(50, 30, 10, 0.08);
+}
+
+.festival-card img {
+    height: 230px;
+    margin-bottom: 20px;
+}
+
+.festival-card h3 {
+    font-family: 'Cinzel', serif;
+    margin-bottom: 10px;
+}
+
+.festival-card p {
+    padding: 0 20px;
+    font-size: 13px;
+    line-height: 1.8;
+    color: #756657;
+}
+
+
+/* CONTACT */
+
+.contact form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 15px;
+    border: 1px solid #e5d3b8;
+    background: #fffdf9;
+    border-radius: 5px;
+    font-family: inherit;
+    outline: none;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    border-color: var(--saffron);
+}
+
+.contact textarea {
+    height: 140px;
+    resize: vertical;
+}
+
+.contact button {
+    align-self: flex-start;
+}
+
+#formStatus {
+    color: #27743c;
+    font-size: 14px;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    background: #26160d;
+    color: white;
+    padding: 45px 20px;
+}
+
+footer h2 {
+    color: #f5b942;
+    font-family: 'Cinzel', serif;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 13px;
+    color: #d4c3b1;
+    margin: 12px 0;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: white;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    color: #f5b942;
+}
+
+.copyright {
+    border-top: 1px solid #594332;
+    padding-top: 20px;
+}
+
+
+/* ANIMATION */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 13px;
+    }
+
+    .teaching-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-container {
+        gap: 30px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        background: #26160d;
+        padding: 25px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .section {
+        padding: 65px 6%;
+    }
+
+    .about-container,
+    .card-container,
+    .festival-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 280px;
+    }
+
+    .hero {
+        min-height: 550px;
+    }
+
+}
+
+@media (max-width: 450px) {
+
+    .teaching-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
